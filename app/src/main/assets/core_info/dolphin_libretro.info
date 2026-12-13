@@ -4,7 +4,7 @@ authors = "Team Dolphin"
 supported_extensions = "gcm|iso|wbfs|ciso|gcz|elf|dol|dff|tgc|wad|rvz|m3u|wia"
 corename = "Dolphin"
 categories = "Emulator"
-license = "GPLv2+"
+license = "GPL-2.0-or-later"
 permissions = ""
 display_version = "Git"
 
@@ -33,9 +33,10 @@ is_experimental = "false"
 
 # BIOS/Firmware
 firmware_count = 4
-firmware0_desc = "Dolphin 'Sys' folder"
+firmware0_desc = "Dolphin 'Sys' folder with dolphin-emu/Sys/codehandler.bin"
 firmware0_path = "dolphin-emu/Sys/codehandler.bin"
 firmware0_opt = "false"
+firmware0_url = "Dolphin.zip"
 firmware1_desc = "dolphin-emu/Sys/GC/JAP/IPL.bin (GameCube JP BIOS)"
 firmware1_path = "dolphin-emu/Sys/GC/JAP/IPL.bin"
 firmware1_opt = "true"
