@@ -1,0 +1,33 @@
+# Software Information
+display_name = "Mattel - HyperScan (HyperScanEmu)"
+authors = "Aloys"
+supported_extensions = "bin|cue|zip"
+corename = "hyperscanemu"
+categories = "Emulator"
+license = "BSD-3-Clause"
+permissions = ""
+display_version = "0.2.0"
+
+# Hardware Information
+manufacturer = "Mattel"
+systemname = "HyperScan"
+systemid = "hyperscan"
+
+# Libretro Features
+database = "Mattel - HyperScan"
+supports_no_game = "false"
+firmware_count = 0
+savestate = "true"
+cheats = "false"
+input_descriptors = "true"
+memory_descriptors = "false"
+libretro_saves = "true"
+core_options = "false"
+load_subsystem = "false"
+hw_render = "false"
+needs_fullpath = "true"
+disk_control = "false"
+is_experimental = "false"
+
+notes = "(!) No BIOS files are required.|(!) The frontend save RAM (.srm) holds one 120-byte RFID card image."
+description = "HyperScanEmu emulates the Mattel HyperScan (Sunplus SPG290). This libretro core loads BIN/CUE/ZIP disc packages without firmware files."
